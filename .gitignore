@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.tsbuildinfo
+.shots/
+server/storage/models/*
+server/storage/_tmp/
+server/storage/models.json
+server/storage/erp.json
+dist/
+.env
+.env.*
+!.env.example
